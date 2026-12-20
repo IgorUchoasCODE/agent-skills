@@ -6,7 +6,22 @@ Coleção centralizada de **Skills customizadas para Agentes de IA (Antigravity 
 
 | Skill | Pasta | Descrição |
 |---|---|---|
-| **Roteiro de Estudo de Linguagem** | [`roteiro-estudo-linguagem/`](./roteiro-estudo-linguagem/SKILL.md) | Cria trilhas e módulos completos de estudo para qualquer linguagem de programação (do extremo básico ao extremo avançado + uso real no mercado), com progressão linear estrita sem pré-requisitos invertidos, código simples comentado linha a linha / componente por componente e desafios graduados. |
+| **Roteiro de Estudo Atômico (Linguagens e Frameworks)** | [`roteiro-estudo-linguagem/`](./roteiro-estudo-linguagem/SKILL.md) | Cria trilhas e módulos completos de estudo para **linguagens de programação e frameworks aplicados no mercado** (ex.: Spring Boot/Security/AI, React/Next.js, FastAPI, NestJS, .NET) na **versão estável mais atual**, com embasamento obrigatório em **documentação oficial**, preparação completa de ambiente (Módulo `00`), progressão linear atômica sem pré-requisitos invertidos, teoria profunda (*o quê, como, onde, quando e quando não usar*), código extremamente comentado componente a componente, auditoria de coerência para iniciantes e curadoria de links oficiais, web e YouTube. |
+
+---
+
+## Estrutura da Skill `roteiro-estudo-linguagem/`
+
+```text
+roteiro-estudo-linguagem/
+├── SKILL.md                                           # Regras pedagógicas, anti-alucinação e fluxo em 6 etapas
+├── examples/
+│   └── modelo-modulo-comentado.md                     # Templates comentados para Linguagem e para Framework de Mercado
+└── references/
+    ├── curriculo-universal-linguagens.md              # Camadas atômicas 00..08 para linguagens puras
+    ├── curriculo-frameworks-mercado.md                # Camadas atômicas 00..11 para frameworks de mercado + equivalências
+    └── checklist-auditoria-e-referencias.md           # Auditoria pós-criação para iniciantes + curadoria Docs/Web/YouTube
+```
 
 ---
 
