@@ -6,9 +6,9 @@ Execute este checklist **obrigatoriamente** após gerar ou atualizar qualquer tr
 
 ## Bloco 1 — Coerência Didática para Iniciantes
 
-- [ ] **Curva progressiva real:** o Módulo `00` prepara o ambiente do zero (instalação, versão, comando de teste) e explica o modelo mental básico sem jogar termos avançados sem contexto.
-- [ ] **Zero pré-requisito invertido:** nenhum módulo `N` usa sintaxe, API, anotação, estrutura de dados ou padrão que só será explicado em `N + 1` ou depois.
-- [ ] **Jargões explicados no primeiro contato:** siglas e termos técnicos (`JVM`, `Heap`, `IoC`, `DTO`, `RAG`, `MCP`, `Race Condition`, `N+1`) são traduzidos em linguagem simples na primeira aparição.
+- [ ] **Curva progressiva real:** o Módulo `00` começa no extremo básico (dor real, analogia, instalação, comando de teste) e empurra internals pesados para módulos posteriores após a prática inicial.
+- [ ] **Zero pré-requisito invertido:** nenhum módulo `N` usa sintaxe, API, comando, anotação, estrutura de dados ou padrão que só será explicado em `N + 1` ou depois.
+- [ ] **Glossário no primeiro contato:** siglas e termos técnicos (`CLI`, `Daemon`, `JVM`, `Heap`, `IoC`, `DTO`, `RAG`, `MCP`, `Race Condition`, `N+1`) são traduzidos em linguagem simples na primeira aparição.
 - [ ] **Exemplos simples antes de complexos:** cada módulo começa resolvendo um problema pequeno e claro antes de evoluir para o caso completo.
 - [ ] **Desafios alinhados e honestos:** os desafios não copiam a solução do exemplo e só exigem conceitos presentes em `00..N` (ou marcam claramente `Bônus de Pesquisa`).
 
@@ -17,17 +17,20 @@ Execute este checklist **obrigatoriamente** após gerar ou atualizar qualquer tr
 ## Bloco 2 — Rigor Técnico e Documentação Oficial
 
 - [ ] **Versão estável mais atual verificada:** a trilha declara explicitamente a versão estável (GA/LTS) confirmada em ferramentas/documentação oficial durante a sessão.
-- [ ] **Zero APIs depreciadas como padrão:** nenhum exemplo ensina métodos/classes obsoletos ou removidos como prática recomendada.
+- [ ] **Zero APIs ou comandos depreciados como padrão:** nenhum exemplo ensina métodos/classes/flags obsoletas ou removidas como prática recomendada (ex.: `version:` em `compose.yml`, `:latest` em Dockerfiles).
 - [ ] **Preview/Experimental sinalizado:** qualquer recurso *preview*, *incubator* ou *experimental* possui aviso explícito e flags necessárias.
-- [ ] **Casos de borda e segurança tratados:** validações de entrada (`null`/negativos/vazios), fechamento de recursos (`try-with-resources`/`using`/`with`), prevenção de injeção e segredos fora do código-fonte.
+- [ ] **Casos de borda e segurança tratados:** validações de entrada (`null`/negativos/vazios), fechamento de recursos (`try-with-resources`/`using`/`with`), prevenção de injeção, usuário não-root e segredos fora do código-fonte/imagens.
 
 ---
 
-## Bloco 3 — Profundidade de Teoria e Comentários no Código
+## Bloco 3 — Profundidade Visual, Teoria e Comentários no Código
 
-- [ ] **Teoria completa (`teoria/README.md`):** contém Objetivo, Pré-requisitos, Dissecação detalhada de componentes, Diagrama ASCII, **Como/Onde/Quando Usar e Quando NÃO Usar**, Armadilhas Comuns e Evolução de Versões.
+- [ ] **Mapa Mental em Árvore ASCII:** cada `teoria/README.md` abre a visão panorâmica do módulo conectando *por que existe*, *peças centrais* e *armadilhas*.
+- [ ] **Código / Comandos Anotados com Setas em ASCII:** os comandos e sintaxes centrais são dissecados token a token com sublinhados (`───`) e setas (`│`, `└─`) alinhados em bloco ````text```` sem linhas cruzadas.
+- [ ] **Teoria completa (`teoria/README.md`):** contém Objetivo, Glossário, Dissecação detalhada (`O QUÊ / COMO / POR QUÊ`), Diagrama de Fluxo/Estado/Memória ASCII, **Árvore de Decisão Visual + Como/Onde/Quando Usar e Quando NÃO Usar**, Armadilhas Comuns e Evolução de Versões.
 - [ ] **Código extremamente comentado (`exemplos/`):** cada classe, interface, `record`/`struct`, anotação, campo, construtor, método, parâmetro, retorno e configuração relevante explica **O QUÊ**, **COMO** e **POR QUÊ**.
-- [ ] **Manifestos e configurações comentados (em frameworks):** arquivos como `pom.xml`, `application.yml`, `package.json`, `pyproject.toml` ou `Dockerfile` explicam o papel de cada dependência/propriedade.
+- [ ] **Tecnologias / Plataformas / CLIs:** comandos entregues em `exemplos/comandos-comentados.md` (Bash/PowerShell + saída esperada + troubleshooting), mini-programas práticos em exemplos e desafios, `gabarito-comentado.md` separado e sistema avaliador (`quiz` + `validar` + `anatomia`).
+- [ ] **Manifestos e configurações comentados:** arquivos como `pom.xml`, `application.yml`, `package.json`, `pyproject.toml`, `Dockerfile` ou `compose.yml` explicam o papel de cada dependência/propriedade.
 
 ---
 
